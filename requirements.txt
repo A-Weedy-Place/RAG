@@ -1,0 +1,12 @@
+torch
+numpy
+langchain
+langchain-community
+sentence-transformers
+faiss-cpu
+llama-cpp-python
+pypdf
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic

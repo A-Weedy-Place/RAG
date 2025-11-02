@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  rag-chatbot:
+    build: .
+    container_name: rag-chatbot
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./vectorstore:/app/vectorstore
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
